@@ -1,0 +1,8 @@
+#debug: true
+
+logging:
+  level:
+    no.maddin: DEBUG
+    org.springframework.web: TRACE
+    org.apache.http.wire: TRACE
+    com.inrupt: TRACE

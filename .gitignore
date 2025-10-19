@@ -1,0 +1,7 @@
+target/
+
+### IntelliJ IDEA ###
+.idea
+.envrc
+
+CLAUDE.local.md
