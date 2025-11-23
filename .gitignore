@@ -5,3 +5,7 @@ target/
 .envrc
 
 CLAUDE.local.md
+.claude/
+
+### Node.js ###
+node_modules/

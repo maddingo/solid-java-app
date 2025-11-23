@@ -1,0 +1,13 @@
+{
+  "name": "solid-login-test",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Solid Pod client credentials automation script",
+  "main": "solid-login.js",
+  "scripts": {
+    "login": "node solid-login.js"
+  },
+  "dependencies": {
+    "@inrupt/solid-client-authn-core": "^2.0.0"
+  }
+}
